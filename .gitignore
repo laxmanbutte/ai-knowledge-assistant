@@ -1,0 +1,10 @@
+venv/
+venv312/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+documents/*.pdf
+vector_db/
+.vscode/
+*.log
